@@ -1,0 +1,3 @@
+1. Muat preprocessor.joblib
+2. Ubah data dengan fungsi transform() (urutan fitur: feature_names.json)
+3. Muat model, hitung probabilitas, bandingkan dengan threshold pada file metrics.

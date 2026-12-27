@@ -1,0 +1,18 @@
+[
+  "amt",
+  "log_amt",
+  "hour_sin",
+  "hour_cos",
+  "day_of_week",
+  "is_night",
+  "age",
+  "log_city_pop",
+  "distance_km",
+  "secs_since_last",
+  "amt_vs_prev_mean",
+  "tx_count_24h",
+  "amt_sum_24h",
+  "category",
+  "gender",
+  "state"
+]
