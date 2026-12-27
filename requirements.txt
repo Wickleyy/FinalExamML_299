@@ -1,0 +1,25 @@
+# FraudLens AI — runtime and reproducible inference dependencies
+# Recommended Python: 3.10+
+
+# Web application
+Flask==3.1.3
+gunicorn==23.0.0
+
+# Data processing and preprocessing artifacts
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Model runtimes
+tensorflow==2.22.1
+torch==2.14.1
+pytorch-tabnet==4.1.0
+
+# Experiment visualization and explainability artifacts
+matplotlib==3.11.2
+seaborn==0.13.2
+shap==0.51.0
+
+# Optional project/package manager recommended by the module
+pdm==2.25.4

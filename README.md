@@ -217,8 +217,10 @@ source .venv/bin/activate
 Install dependencies:
 
 ```bash
-pip install flask pandas numpy joblib tensorflow==2.22.1 torch==2.14.1 pytorch-tabnet
+pip install -r requirements.txt
 ```
+
+The pinned dependencies are listed in [`requirements.txt`](requirements.txt). The project uses Python 3.10+ and includes the PDM package manager recommended by the module. To install with PDM, run `pdm install` from the project root.
 
 ## Penggunaan
 
