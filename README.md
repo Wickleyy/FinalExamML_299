@@ -316,7 +316,7 @@ DEMOOO/
 Aplikasi dapat dijalankan secara lokal menggunakan Flask. Public live demo belum dicantumkan karena URL deployment belum tersedia.
 
 ```text
-Live Demo: akan ditambahkan setelah deployment
+Live Demo: https://frauddec.withnisya.my.id/
 ```
 
 ## Pengembangan Selanjutnya
@@ -347,3 +347,7 @@ Proyek ini dibuat untuk kebutuhan akademik. Lisensi dataset dan artefak model me
 ---
 
 **Last Updated:** December 2026 · **Version:** 2.0.0
+
+## Deployment Debian
+
+Panduan khusus untuk server pribadi Debian tersedia di [README.DEBIAN.md](README.DEBIAN.md), termasuk konfigurasi Gunicorn, systemd, Nginx reverse proxy, firewall, dan HTTPS.
